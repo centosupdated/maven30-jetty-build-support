@@ -4,7 +4,7 @@
 
 Name:           %{?scl_prefix}%{pkg_name}
 Version:        1.1
-Release:        9.6%{?dist}
+Release:        9.8%{?dist}
 Summary:        Jetty build support files
 # licensing bug upstream
 # https://bugs.eclipse.org/bugs/show_bug.cgi?id=362646
@@ -14,7 +14,7 @@ URL:            http://www.eclipse.org/jetty/
 Source0:        http://git.eclipse.org/c/jetty/org.eclipse.jetty.toolchain.git/snapshot/%{pkg_name}-%{version}.tar.bz2
 BuildArch:      noarch
 
-BuildRequires:  %{?scl_prefix}maven-local
+BuildRequires:  %{?scl_prefix_java_common}maven-local
 BuildRequires:  %{?scl_prefix}maven-source-plugin
 BuildRequires:  %{?scl_prefix}jetty-toolchain
 
@@ -56,6 +56,12 @@ pushd %{pkg_name}
 %doc jetty-distribution-remote-resources/src/main/resources/*
 
 %changelog
+* Tue Jan 13 2015 Michael Simacek <msimacek@redhat.com> - 1.1-9.8
+- Mass rebuild 2015-01-13
+
+* Tue Jan 06 2015 Michael Simacek <msimacek@redhat.com> - 1.1-9.7
+- Mass rebuild 2015-01-06
+
 * Mon May 26 2014 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.1-9.6
 - Mass rebuild 2014-05-26
 
